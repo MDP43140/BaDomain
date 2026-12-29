@@ -44,7 +44,9 @@ while IFS= read -r line;do
 		*apple.com.akadns.net)
 			echo "$line" >> ${service_output_folder}/NoApple.tmp
 		;;
-		*.steamchina.com)
+		*.snssdk.com|\
+		*.steamchina.com|\
+		*.zijieapi.com)
 			echo "$line" >> ${service_output_folder}/NoChinaOverseaSpy.tmp
 		;;
 		*.cdninstagram.com|\
@@ -198,10 +200,12 @@ while IFS= read -r line;do
 		*.bytetcdn.com|\
 		*.bytetos.com|\
 		*.bytevcloud.com|\
+		*.bytevcloudapi.com|\
 		*.capcut.com|\
 		*.capcutapi.com|\
 		*.capcutstatic.com|\
 		*.douyinstatic.com|\
+		*.goofy-cdn.com|\
 		*.ibytedapm.com|\
 		*.ibytedos.com|\
 		*.ibytedtos.com|\
@@ -247,7 +251,8 @@ while IFS= read -r line;do
 		*.ttdns2.com|\
 		*.ttlivecdn.com|\
 		*.ttwstatic.com|\
-		*.trae.ai)
+		*.trae.ai|\
+		*.vodupload.com)
 			# Yup no joke, bytedance (just like other chinese services)
 			# literally just bought 70 domains, no one does this
 			# with Apple + Facebook + Roblox + Samsung (12 + 15 + 3 + 17 = 47, all of them are not china btw)
