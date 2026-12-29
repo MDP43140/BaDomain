@@ -1,15 +1,17 @@
 #
 # Name: BaDomain
 # Desc: An "add-on" to block even more domains that existing lists cover already
-# Version: 03.10.2026
+# Version: 30.12.2026
 # Update: 1 day
 #
 
+006f6e86-dnsotls-ds.metric.gstatic.com
 022ac7be-dnsotls-ds.metric.gstatic.com
 05530078-dnsotls-ds.metric.gstatic.com
 05b698e1e24064861d8e9abc365ca6a4.safeframe.googlesyndication.com
 05efspdbawfc.puscomosca.com
 07c225f3.online
+097409a6-dnsotls-ds.metric.gstatic.com
 0.datadog.pool.ntp.org
 0e11356f-dnsotls-ds.metric.gstatic.com
 0ea631b8-dnsotls-ds.metric.gstatic.com
@@ -42,6 +44,7 @@
 11uj0m.launches.appsflyersdk.com
 11uj0m-register.appsflyersdk.com
 11.ygti905ffth6.com
+1212dcc3-dnsotls-ds.metric.gstatic.com
 122ceb1b-dnsotls-ds.metric.gstatic.com
 123.sogou.com
 126.net
@@ -197,6 +200,7 @@
 3bjjlx.launches.appsflyersdk.com
 3bjjlx-register.appsflyersdk.com
 3c06fe08-dnsotls-ds.metric.gstatic.com
+3d3c9742-dnsotls-ds.metric.gstatic.com
 3.datadog.pool.ntp.org
 3dsintegrator.com
 3.fb.stg.content-loader.com
@@ -247,6 +251,7 @@
 4cinsights.com
 4e8139bf-dnsotls-ds.metric.gstatic.com
 4e924021-dnsotls-ds.metric.gstatic.com
+4f8dcf26-dnsotls-ds.metric.gstatic.com
 4.fb.stg.content-loader.com
 4.fb.stg.html-load.com
 4gnetfree.top
@@ -388,6 +393,7 @@
 79423.analytics.edgekey.net
 796294e0-dnsotls-ds.metric.gstatic.com
 7a9e4ef2-dnsotls-ds.metric.gstatic.com
+7b232592-dnsotls-ds.metric.gstatic.com
 7b2ca39378.com
 7bbf6562-dnsotls-ds.metric.gstatic.com
 7bc9a046-dnsotls-ds.metric.gstatic.com
@@ -404,6 +410,7 @@
 7.ygti905ffth6.com
 7zstX8-dnsotls-ds.metric.gstatic.com
 80c04aaf-dnsotls-ds.metric.gstatic.com
+80dc833f-dnsotls-ds.metric.gstatic.com
 818c313d-dnsotls-ds.metric.gstatic.com
 81e98c5a38.aac585e70c.com
 826b2b34-dnsotls-ds.metric.gstatic.com
@@ -423,11 +430,13 @@
 8DmO84-dnsotls-ds.metric.gstatic.com
 8ed343a6-dnsotls-ds.metric.gstatic.com
 8ee01d51-dnsotls-ds.metric.gstatic.com
+8f61221a-dnsotls-ds.metric.gstatic.com
 8.fb.stg.content-loader.com
 8.fb.stg.html-load.com
 8.ygti905ffth6.com
 9199.us
 91.com
+91e7e1db-dnsotls-ds.metric.gstatic.com
 9206adde-dnsotls-ds.metric.gstatic.com
 92e2e3e863.5a6c114183.com
 92image.levect.com
@@ -488,6 +497,7 @@ a5cf870526ee8046d26235be996b36b9.safeframe.googlesyndication.com
 a.64e98469810bd13e2b45e52d19d6fddfe333b3528350d8cfa792d478.com
 a67241d6-dnsotls-ds.metric.gstatic.com
 a8367010-dnsotls-ds.metric.gstatic.com
+a8d20a5a-dnsotls-ds.metric.gstatic.com
 a.954ea5dcf2a4676c48b30de1262ab03e10a4ae8a82d3e73908fa4653.com
 aacdn.nagich.com
 aa-cdn.net
@@ -1732,6 +1742,7 @@ c6e2a016-dnsotls-ds.metric.gstatic.com
 c.6sc.co
 c7cocc.cdn-settings.appsflyersdk.com
 c81d3855-dnsotls-ds.metric.gstatic.com
+c885aebf-dnsotls-ds.metric.gstatic.com
 c8d7a6b7-dnsotls-ds.metric.gstatic.com
 ca7018e6-dnsotls-ds.metric.gstatic.com
 cabinet2-sea.taximaxim.com
@@ -2723,6 +2734,7 @@ dwz.n.shifen.com
 dxp.baidu.com
 dynamodb.us-west-2.amazonaws.com
 dyn.kingsoftstore.com
+e0185920-dnsotls-ds.metric.gstatic.com
 e0cc20e4-dnsotls-ds.metric.gstatic.com
 e10204.dsca.akamaiedge.net
 e10499.dsce9.akamaiedge.net
@@ -2766,6 +2778,7 @@ ebCYPh-dnsotls-ds.metric.gstatic.com
 ebgkrf-cdn-settings.appsflyersdk.com
 ebgkrf.cdn-settings.appsflyersdk.com
 ebgkrf-conversions.appsflyersdk.com
+ebgkrf.conversions.appsflyersdk.com
 ebgkrf-dlsdk.appsflyersdk.com
 ebgkrf-gcdsdk.appsflyersdk.com
 ebgkrf.gcdsdk.appsflyersdk.com
@@ -2999,6 +3012,7 @@ f82esp.inapps.appsflyersdk.com
 f82esp-launches.appsflyersdk.com
 f82esp.launches.appsflyersdk.com
 f82esp-register.appsflyersdk.com
+f8a8daf1-dnsotls-ds.metric.gstatic.com
 fa4lut-adrevenue.appsflyersdk.com
 fa4lut-cdn-settings.appsflyersdk.com
 fa4lut.cdn-settings.appsflyersdk.com

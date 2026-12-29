@@ -5,7 +5,6 @@
 ### TODO: add another misc file for chinese domains (BRUH TOO FUCKING MUCHHHHHHHHH).
 
 0.0.0.0 110.zhaopin.com
-0.0.0.0 12377.cn
 0.0.0.0 127.net
 0.0.0.0 163.com
 0.0.0.0 17roco.qq.com
@@ -31,7 +30,6 @@
 0.0.0.0 api.bilibili.com
 0.0.0.0 api.bilibili.tv
 0.0.0.0 api.biliintl.com
-0.0.0.0 api.fview.cn
 0.0.0.0 api.iq.com
 0.0.0.0 api.sina.com.cn
 0.0.0.0 api.tenderu.me
@@ -46,7 +44,6 @@
 0.0.0.0 arms-retcode-sg.aliyuncs.com
 0.0.0.0 assets.cathaypacific.com
 0.0.0.0 assistant-dra.op.dbankcloud.cn
-0.0.0.0 atom-log.3.cn
 0.0.0.0 auth-asg-en.aliyuncs.com
 0.0.0.0 auto.itc.cn
 0.0.0.0 avlsec.oss-cn-hangzhou.aliyuncs.com
@@ -150,7 +147,6 @@
 0.0.0.0 highpin.zhaopin.com
 0.0.0.0 hippy.stream.kg.qq.com
 0.0.0.0 hk.api.unipay.qq.com
-0.0.0.0 hsdata.afafb.com
 0.0.0.0 h.trace.qq.com
 0.0.0.0 huatuo.qq.com
 0.0.0.0 hubble-js-bucket.nosdn.127.net
@@ -256,7 +252,6 @@
 0.0.0.0 p.bstarstatic.com.w.kunlunsl.com
 0.0.0.0 pc.weixin.qq.com
 0.0.0.0 petkvl.oss-cn-hongkong.aliyuncs.com
-0.0.0.0 pingfore.qq.com
 0.0.0.0 ping.huatuo.qq.com
 0.0.0.0 pingjs.qq.com
 0.0.0.0 pingma.qq.com
@@ -338,7 +333,6 @@
 0.0.0.0 storedl5f.nearme.com.cn
 0.0.0.0 storedl5.nearme.com.cn
 0.0.0.0 storedl6f.nearme.cn
-0.0.0.0 storedl6f.nearme.com.cn
 0.0.0.0 storedl8f.nearme.cn
 0.0.0.0 storefsf.nearme.com.cn
 0.0.0.0 store.steamchina.com
@@ -351,7 +345,6 @@
 0.0.0.0 t2.focus-img.cn
 0.0.0.0 t3.focus-img.cn
 0.0.0.0 t4.focus-img.cn
-0.0.0.0 tadata.afafb.com
 0.0.0.0 tap-snow-hk.cn-hongkong.log.aliyuncs.com
 0.0.0.0 td.zhaopin.com
 0.0.0.0 tech.china.com.cn
@@ -376,7 +369,6 @@
 0.0.0.0 u3.teddymobile.cn
 0.0.0.0 uc.cn
 0.0.0.0 unity.cn
-0.0.0.0 unity-cn-prd.cdn.unity.cn
 0.0.0.0 vchat-tigo-res.oss-accelerate.aliyuncs.com
 0.0.0.0 vfiles.gtimg.cn
 0.0.0.0 vfiles-raw.gtimg.cn

@@ -1464,6 +1464,7 @@ global-h1.bytedance.map.fastly.net
 gms-ns.byteoversea.com
 go.bytedance.net
 go.bytehouse.cloud
+goofy-deploy-cdn-sg.tiktok-row.net
 gplog-sg.byteoversea.com
 gplog-sg.byteoversea.com.edgekey.net
 gplog-sg.byteoversea.com.ttdns2.com
@@ -1660,6 +1661,8 @@ image.toutiao.com
 image-va.musical.ly
 image-va.tiktokv.com
 imagex.ap-singapore-1.bytedanceapi.com
+imagex-ap-singapore-1.bytevcloudapi.com
+imagex-ap-singapore-1.bytevcloudapi.com.edgekey.net
 imagex.bytedanceapi.com
 imagex-settings.bytedanceapi.com
 imagex.us-east-1.bytedanceapi.com
@@ -2668,6 +2671,7 @@ oec-api.tiktokv.com
 oec-im-frontier.us.tiktokv.com
 oec-im-frontier.us.tiktokv.com.edgekey.net
 oec-im-frontier.us.tiktokv.com.ttdns4.com
+oec-im-tt-sg.tiktokglobalshopv.com
 omega.bytedance.net
 one.bytedance.net
 op.bytedance.net
@@ -2826,6 +2830,7 @@ p16-test-sg.ibyteimg.com.edgesuite.net
 p16-test.tiktokcdn.com
 p16-test-va.ibyteimg.com
 p16-test-va.ibyteimg.com.edgesuite.net
+p16-tiktok-ads-sg.tiktokcdn.com
 p16.tiktokcdn.com
 p16-tiktokcdn-com.akamaized.net
 p16.tiktokcdn.com.edgesuite.net

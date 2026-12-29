@@ -1,15 +1,17 @@
 #
 # Name: BaDomain
 # Desc: An "add-on" to block even more domains that existing lists cover already
-# Version: 30.08.2026
+# Version: 30.12.2026
 # Update: 1 day
 #
 
+0.0.0.0 006f6e86-dnsotls-ds.metric.gstatic.com
 0.0.0.0 022ac7be-dnsotls-ds.metric.gstatic.com
 0.0.0.0 05530078-dnsotls-ds.metric.gstatic.com
 0.0.0.0 05b698e1e24064861d8e9abc365ca6a4.safeframe.googlesyndication.com
 0.0.0.0 05efspdbawfc.puscomosca.com
 0.0.0.0 07c225f3.online
+0.0.0.0 097409a6-dnsotls-ds.metric.gstatic.com
 0.0.0.0 0.datadog.pool.ntp.org
 0.0.0.0 0e11356f-dnsotls-ds.metric.gstatic.com
 0.0.0.0 0ea631b8-dnsotls-ds.metric.gstatic.com
@@ -42,6 +44,7 @@
 0.0.0.0 11uj0m.launches.appsflyersdk.com
 0.0.0.0 11uj0m-register.appsflyersdk.com
 0.0.0.0 11.ygti905ffth6.com
+0.0.0.0 1212dcc3-dnsotls-ds.metric.gstatic.com
 0.0.0.0 122ceb1b-dnsotls-ds.metric.gstatic.com
 0.0.0.0 123.sogou.com
 0.0.0.0 126.net
@@ -197,6 +200,7 @@
 0.0.0.0 3bjjlx.launches.appsflyersdk.com
 0.0.0.0 3bjjlx-register.appsflyersdk.com
 0.0.0.0 3c06fe08-dnsotls-ds.metric.gstatic.com
+0.0.0.0 3d3c9742-dnsotls-ds.metric.gstatic.com
 0.0.0.0 3.datadog.pool.ntp.org
 0.0.0.0 3dsintegrator.com
 0.0.0.0 3.fb.stg.content-loader.com
@@ -247,6 +251,7 @@
 0.0.0.0 4cinsights.com
 0.0.0.0 4e8139bf-dnsotls-ds.metric.gstatic.com
 0.0.0.0 4e924021-dnsotls-ds.metric.gstatic.com
+0.0.0.0 4f8dcf26-dnsotls-ds.metric.gstatic.com
 0.0.0.0 4.fb.stg.content-loader.com
 0.0.0.0 4.fb.stg.html-load.com
 0.0.0.0 4gnetfree.top
@@ -388,6 +393,7 @@
 0.0.0.0 79423.analytics.edgekey.net
 0.0.0.0 796294e0-dnsotls-ds.metric.gstatic.com
 0.0.0.0 7a9e4ef2-dnsotls-ds.metric.gstatic.com
+0.0.0.0 7b232592-dnsotls-ds.metric.gstatic.com
 0.0.0.0 7b2ca39378.com
 0.0.0.0 7bbf6562-dnsotls-ds.metric.gstatic.com
 0.0.0.0 7bc9a046-dnsotls-ds.metric.gstatic.com
@@ -404,6 +410,7 @@
 0.0.0.0 7.ygti905ffth6.com
 0.0.0.0 7zstX8-dnsotls-ds.metric.gstatic.com
 0.0.0.0 80c04aaf-dnsotls-ds.metric.gstatic.com
+0.0.0.0 80dc833f-dnsotls-ds.metric.gstatic.com
 0.0.0.0 818c313d-dnsotls-ds.metric.gstatic.com
 0.0.0.0 81e98c5a38.aac585e70c.com
 0.0.0.0 826b2b34-dnsotls-ds.metric.gstatic.com
@@ -423,11 +430,13 @@
 0.0.0.0 8DmO84-dnsotls-ds.metric.gstatic.com
 0.0.0.0 8ed343a6-dnsotls-ds.metric.gstatic.com
 0.0.0.0 8ee01d51-dnsotls-ds.metric.gstatic.com
+0.0.0.0 8f61221a-dnsotls-ds.metric.gstatic.com
 0.0.0.0 8.fb.stg.content-loader.com
 0.0.0.0 8.fb.stg.html-load.com
 0.0.0.0 8.ygti905ffth6.com
 0.0.0.0 9199.us
 0.0.0.0 91.com
+0.0.0.0 91e7e1db-dnsotls-ds.metric.gstatic.com
 0.0.0.0 9206adde-dnsotls-ds.metric.gstatic.com
 0.0.0.0 92e2e3e863.5a6c114183.com
 0.0.0.0 92image.levect.com
@@ -488,6 +497,7 @@
 0.0.0.0 a.64e98469810bd13e2b45e52d19d6fddfe333b3528350d8cfa792d478.com
 0.0.0.0 a67241d6-dnsotls-ds.metric.gstatic.com
 0.0.0.0 a8367010-dnsotls-ds.metric.gstatic.com
+0.0.0.0 a8d20a5a-dnsotls-ds.metric.gstatic.com
 0.0.0.0 a.954ea5dcf2a4676c48b30de1262ab03e10a4ae8a82d3e73908fa4653.com
 0.0.0.0 aacdn.nagich.com
 0.0.0.0 aa-cdn.net
@@ -1731,6 +1741,7 @@
 0.0.0.0 c.6sc.co
 0.0.0.0 c7cocc.cdn-settings.appsflyersdk.com
 0.0.0.0 c81d3855-dnsotls-ds.metric.gstatic.com
+0.0.0.0 c885aebf-dnsotls-ds.metric.gstatic.com
 0.0.0.0 c8d7a6b7-dnsotls-ds.metric.gstatic.com
 0.0.0.0 ca7018e6-dnsotls-ds.metric.gstatic.com
 0.0.0.0 cabinet2-sea.taximaxim.com
@@ -2722,6 +2733,7 @@
 0.0.0.0 dxp.baidu.com
 0.0.0.0 dynamodb.us-west-2.amazonaws.com
 0.0.0.0 dyn.kingsoftstore.com
+0.0.0.0 e0185920-dnsotls-ds.metric.gstatic.com
 0.0.0.0 e0cc20e4-dnsotls-ds.metric.gstatic.com
 0.0.0.0 e10204.dsca.akamaiedge.net
 0.0.0.0 e10499.dsce9.akamaiedge.net
@@ -2765,6 +2777,7 @@
 0.0.0.0 ebgkrf-cdn-settings.appsflyersdk.com
 0.0.0.0 ebgkrf.cdn-settings.appsflyersdk.com
 0.0.0.0 ebgkrf-conversions.appsflyersdk.com
+0.0.0.0 ebgkrf.conversions.appsflyersdk.com
 0.0.0.0 ebgkrf-dlsdk.appsflyersdk.com
 0.0.0.0 ebgkrf-gcdsdk.appsflyersdk.com
 0.0.0.0 ebgkrf.gcdsdk.appsflyersdk.com
@@ -2998,6 +3011,7 @@
 0.0.0.0 f82esp-launches.appsflyersdk.com
 0.0.0.0 f82esp.launches.appsflyersdk.com
 0.0.0.0 f82esp-register.appsflyersdk.com
+0.0.0.0 f8a8daf1-dnsotls-ds.metric.gstatic.com
 0.0.0.0 fa4lut-adrevenue.appsflyersdk.com
 0.0.0.0 fa4lut-cdn-settings.appsflyersdk.com
 0.0.0.0 fa4lut.cdn-settings.appsflyersdk.com

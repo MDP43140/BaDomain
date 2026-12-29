@@ -5,7 +5,6 @@
 ### TODO: add another misc file for chinese domains (BRUH TOO FUCKING MUCHHHHHHHHH).
 
 110.zhaopin.com
-12377.cn
 127.net
 163.com
 17roco.qq.com
@@ -31,7 +30,6 @@ api.afdback.iq.com
 api.bilibili.com
 api.bilibili.tv
 api.biliintl.com
-api.fview.cn
 api.iq.com
 api.sina.com.cn
 api.tenderu.me
@@ -46,7 +44,6 @@ aretis.cc
 arms-retcode-sg.aliyuncs.com
 assets.cathaypacific.com
 assistant-dra.op.dbankcloud.cn
-atom-log.3.cn
 auth-asg-en.aliyuncs.com
 auto.itc.cn
 avlsec.oss-cn-hangzhou.aliyuncs.com
@@ -150,7 +147,6 @@ hebyz2023.zhaopin.com
 highpin.zhaopin.com
 hippy.stream.kg.qq.com
 hk.api.unipay.qq.com
-hsdata.afafb.com
 h.trace.qq.com
 huatuo.qq.com
 hubble-js-bucket.nosdn.127.net
@@ -256,7 +252,6 @@ pay.weixin.qq.com
 p.bstarstatic.com.w.kunlunsl.com
 pc.weixin.qq.com
 petkvl.oss-cn-hongkong.aliyuncs.com
-pingfore.qq.com
 ping.huatuo.qq.com
 pingjs.qq.com
 pingma.qq.com
@@ -338,7 +333,6 @@ storedl5f.nearme.cn
 storedl5f.nearme.com.cn
 storedl5.nearme.com.cn
 storedl6f.nearme.cn
-storedl6f.nearme.com.cn
 storedl8f.nearme.cn
 storefsf.nearme.com.cn
 store.steamchina.com
@@ -351,7 +345,6 @@ t1.focus-img.cn
 t2.focus-img.cn
 t3.focus-img.cn
 t4.focus-img.cn
-tadata.afafb.com
 tap-snow-hk.cn-hongkong.log.aliyuncs.com
 td.zhaopin.com
 tech.china.com.cn
@@ -376,7 +369,6 @@ u2.teddymobile.cn
 u3.teddymobile.cn
 uc.cn
 unity.cn
-unity-cn-prd.cdn.unity.cn
 vchat-tigo-res.oss-accelerate.aliyuncs.com
 vfiles.gtimg.cn
 vfiles-raw.gtimg.cn

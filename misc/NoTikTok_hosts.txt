@@ -1464,6 +1464,7 @@
 0.0.0.0 gms-ns.byteoversea.com
 0.0.0.0 go.bytedance.net
 0.0.0.0 go.bytehouse.cloud
+0.0.0.0 goofy-deploy-cdn-sg.tiktok-row.net
 0.0.0.0 gplog-sg.byteoversea.com
 0.0.0.0 gplog-sg.byteoversea.com.edgekey.net
 0.0.0.0 gplog-sg.byteoversea.com.ttdns2.com
@@ -1660,6 +1661,8 @@
 0.0.0.0 image-va.musical.ly
 0.0.0.0 image-va.tiktokv.com
 0.0.0.0 imagex.ap-singapore-1.bytedanceapi.com
+0.0.0.0 imagex-ap-singapore-1.bytevcloudapi.com
+0.0.0.0 imagex-ap-singapore-1.bytevcloudapi.com.edgekey.net
 0.0.0.0 imagex.bytedanceapi.com
 0.0.0.0 imagex-settings.bytedanceapi.com
 0.0.0.0 imagex.us-east-1.bytedanceapi.com
@@ -2668,6 +2671,7 @@
 0.0.0.0 oec-im-frontier.us.tiktokv.com
 0.0.0.0 oec-im-frontier.us.tiktokv.com.edgekey.net
 0.0.0.0 oec-im-frontier.us.tiktokv.com.ttdns4.com
+0.0.0.0 oec-im-tt-sg.tiktokglobalshopv.com
 0.0.0.0 omega.bytedance.net
 0.0.0.0 one.bytedance.net
 0.0.0.0 op.bytedance.net
@@ -2826,6 +2830,7 @@
 0.0.0.0 p16-test.tiktokcdn.com
 0.0.0.0 p16-test-va.ibyteimg.com
 0.0.0.0 p16-test-va.ibyteimg.com.edgesuite.net
+0.0.0.0 p16-tiktok-ads-sg.tiktokcdn.com
 0.0.0.0 p16.tiktokcdn.com
 0.0.0.0 p16-tiktokcdn-com.akamaized.net
 0.0.0.0 p16.tiktokcdn.com.edgesuite.net
